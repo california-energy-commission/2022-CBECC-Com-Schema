@@ -15707,13 +15707,13 @@ End If</xsd:documentation>
               <xsd:annotation>
                 <xsd:documentation source="FieldText"/>
                 <xsd:documentation source="AdditionalRequirements">
-                  <d:i> Selections made by Documentation Author indicate which Certificates of Acceptance must be submitted for the features to be recognized for compliance.  These documents must be provided to the building inspector during construction and must be completed through an Acceptance Test Technician Certification Provider (ATTCP).  For more information visit: https://www.energy.ca.gov/title24/2019standards/2019_compliance_documents/Nonresidential_Documents/NRCA/  </d:i>
+                  <d:i> Selections made by Documentation Author indicate which Certificates of Acceptance must be submitted for the features to be recognized for compliance.  These documents must be provided to the building inspector during construction. Lighting controls and mechanical NRCAs must be completed through an Acceptance Test Technician Certification Provider (ATTCP).</d:i>
                 </xsd:documentation>
               </xsd:annotation>
             </xsd:element>
             <xsd:element name="LmcaLabel01" minOccurs="0">
               <xsd:annotation>
-                <xsd:documentation source="FieldText">Building Component</xsd:documentation>
+                <xsd:documentation source="FieldText">Building Component<d:sup>1</d:sup></xsd:documentation>
               </xsd:annotation>
             </xsd:element>
             <xsd:element name="LmcaLabel02" minOccurs="0">
@@ -16251,6 +16251,14 @@ End If</xsd:documentation>
             <xsd:element name="Lmca35_SystemsToFieldVerify" type="comp:SystemsToFieldVerify" minOccurs="0">
               <xsd:annotation>
                 <xsd:documentation source="FieldText">Systems To Be Field Verified</xsd:documentation>
+              </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="LmcaEndNote1" minOccurs="0">
+              <xsd:annotation>
+                <xsd:documentation source="FieldText"/>
+                <xsd:documentation source="AdditionalRequirements">
+                  <d:i><d:sup>1</d:sup>Refer to other prescriptive NRCC forms applicable to the project for additional NRCA tests required that are not included in the NRCC-PRF-E form</d:i>
+                </xsd:documentation>
               </xsd:annotation>
             </xsd:element>
             <xsd:element name="TableCountCAMch" minOccurs="0">
